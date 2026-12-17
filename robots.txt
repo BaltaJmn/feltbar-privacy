@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://feltbar.baltajmn.dev/sitemap.xml

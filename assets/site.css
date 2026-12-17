@@ -1,0 +1,17 @@
+:root{--lining:#16121e;--panel:#231d2f;--chalk:#f3efe9;--dust:#a79fb2;--brass:#e2b659;--mint:#60d69b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--lining);color:var(--chalk);font:17px/1.55 ui-rounded,"SF Pro Rounded",system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:40px 22px 60px}
+header{display:flex;gap:14px;align-items:center;margin-bottom:34px}
+header img{width:56px;height:56px;border-radius:13px}
+header b{font-size:22px;color:var(--brass)}
+header small{display:block;color:var(--dust)}
+h1{font-size:34px;line-height:1.15;margin:0 0 14px}
+h2{font-size:19px;margin:0 0 6px;color:var(--brass)}
+p{margin:0 0 12px}
+section{background:var(--panel);border-radius:18px;padding:18px 20px;margin:14px 0}
+section p:last-child{margin:0}
+a{color:var(--brass)}
+.dim{color:var(--dust)}
+ol{padding-left:22px}
+nav{margin-top:34px;display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
